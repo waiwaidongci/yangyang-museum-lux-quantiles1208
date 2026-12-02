@@ -1,0 +1,35 @@
+{
+  "generated_at_utc": "2026-12-02T20:14:05Z",
+  "cabinets_total": 42,
+  "r1_decision_counts": {
+    "KEEP": 12,
+    "REPLACE": 24,
+    "OUT_NEW": 6,
+    "OUT_OLD": 0
+  },
+  "r2_decision_counts": {
+    "KEEP": 12,
+    "REPLACE": 24,
+    "OUT_NEW": 0,
+    "OUT_OLD": 6
+  },
+  "final_disposition_counts": {
+    "留签-草稿单撤回": 4,
+    "留签": 8,
+    "已换签-回执合格留用": 10,
+    "待换-R2改派单未领": 14,
+    "待换-补测R2单未领": 6
+  },
+  "order_counts_total": 34,
+  "order_status_counts": {
+    "withdrawn": 4,
+    "receipted_closed": 10,
+    "reassigned_dispatched": 14,
+    "dispatched_unclaimed": 6
+  },
+  "events_total": 122,
+  "r1_run_id": "9c156626-47be-4592-ae38-4d71f1695aa5",
+  "r2_run_id": "7ed1a0a9-9eb0-4ac1-baac-4bcfeefac40b",
+  "r1_approved_at": "2026-12-02T19:59:53.606760Z",
+  "r2_approved_at": "2026-12-02T20:01:53.188579Z"
+}

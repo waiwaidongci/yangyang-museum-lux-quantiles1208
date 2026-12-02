@@ -1,0 +1,98 @@
+[
+  {
+    "id": "museum-lux-sup-we-1",
+    "gallery": "weaving",
+    "local_lux": 6.4,
+    "reference_lux": 2.6,
+    "_step": -3,
+    "_reason": "outer-range supplementary sweep point"
+  },
+  {
+    "id": "museum-lux-sup-we-2",
+    "gallery": "weaving",
+    "local_lux": 15.2,
+    "reference_lux": 12.87,
+    "_step": -1,
+    "_reason": "outer-range supplementary sweep point"
+  },
+  {
+    "id": "museum-lux-sup-we-3",
+    "gallery": "weaving",
+    "local_lux": 291.9,
+    "reference_lux": 320.71,
+    "_step": 63,
+    "_reason": "outer-range supplementary sweep point"
+  },
+  {
+    "id": "museum-lux-sup-we-4",
+    "gallery": "weaving",
+    "local_lux": 326.5,
+    "reference_lux": 353.73,
+    "_step": 70,
+    "_reason": "outer-range supplementary sweep point"
+  },
+  {
+    "id": "museum-lux-sup-ce-1",
+    "gallery": "ceremony",
+    "local_lux": 8.6,
+    "reference_lux": 3.86,
+    "_step": -3,
+    "_reason": "outer-range supplementary sweep point"
+  },
+  {
+    "id": "museum-lux-sup-ce-2",
+    "gallery": "ceremony",
+    "local_lux": 17.1,
+    "reference_lux": 12.94,
+    "_step": -1,
+    "_reason": "outer-range supplementary sweep point"
+  },
+  {
+    "id": "museum-lux-sup-ce-3",
+    "gallery": "ceremony",
+    "local_lux": 354.7,
+    "reference_lux": 320.65,
+    "_step": 63,
+    "_reason": "outer-range supplementary sweep point"
+  },
+  {
+    "id": "museum-lux-sup-ce-4",
+    "gallery": "ceremony",
+    "local_lux": 398.0,
+    "reference_lux": 355.17,
+    "_step": 70,
+    "_reason": "outer-range supplementary sweep point"
+  },
+  {
+    "id": "museum-lux-sup-to-1",
+    "gallery": "tools",
+    "local_lux": 8.9,
+    "reference_lux": 3.48,
+    "_step": -3,
+    "_reason": "outer-range supplementary sweep point"
+  },
+  {
+    "id": "museum-lux-sup-to-2",
+    "gallery": "tools",
+    "local_lux": 20.5,
+    "reference_lux": 13.88,
+    "_step": -1,
+    "_reason": "outer-range supplementary sweep point"
+  },
+  {
+    "id": "museum-lux-sup-to-3",
+    "gallery": "tools",
+    "local_lux": 416.7,
+    "reference_lux": 320.06,
+    "_step": 63,
+    "_reason": "outer-range supplementary sweep point"
+  },
+  {
+    "id": "museum-lux-sup-to-4",
+    "gallery": "tools",
+    "local_lux": 466.8,
+    "reference_lux": 353.77,
+    "_step": 70,
+    "_reason": "outer-range supplementary sweep point"
+  }
+]

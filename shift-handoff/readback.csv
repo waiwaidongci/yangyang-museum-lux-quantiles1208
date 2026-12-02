@@ -1,0 +1,43 @@
+cabinet_id,gallery,original_signed_lux,actually_pasted_label_lux,actually_pasted_scale,receipt_status,latest_approved_scale,r2_decision,r2_conversion_diff_lux,active_order_id,final_disposition,pending_status
+CAB-CE-01,ceremony,28.6,28.6,R0-legacy-ratio(原签保留),none,R2,KEEP,1.77,HX-20261203-D01,留签-草稿单撤回,无待换：R2 重判留签，未领单 HX-20261203-D01 已撤回
+CAB-CE-02,ceremony,49.3,49.3,R0-legacy-ratio(原签保留),none,R2,KEEP,0.49,,留签,无待换：R1/R2 两尺均判定留签
+CAB-CE-03,ceremony,72.8,70.7,R1,receipted@2026-12-02T20:01:44Z,R2,REPLACE,2.42,HX-20261203-01,已换签-回执合格留用,无待换：已按 R1 单实贴并回执，R2 重判合格（差≤2lux）
+CAB-CE-04,ceremony,95.7,95.7,R0-legacy-ratio(原签未动),none,R2,REPLACE,3.34,HX-20261203-02,待换-R2改派单未领,待换：原 R1 单 HX-20261203-02 未领，已改派 R2 规格 93.1 lux
+CAB-CE-05,ceremony,118.5,118.5,R0-legacy-ratio(原签未动),none,R2,REPLACE,4.33,HX-20261203-03,待换-R2改派单未领,待换：原 R1 单 HX-20261203-03 未领，已改派 R2 规格 115.5 lux
+CAB-CE-06,ceremony,143.0,139.3,R1,receipted@2026-12-02T20:01:49Z,R2,REPLACE,4.81,HX-20261203-04,已换签-回执合格留用,无待换：已按 R1 单实贴并回执，R2 重判合格（差≤2lux）
+CAB-CE-07,ceremony,167.0,167.0,R0-legacy-ratio(原签未动),none,R2,REPLACE,4.14,HX-20261203-05,待换-R2改派单未领,待换：原 R1 单 HX-20261203-05 未领，已改派 R2 规格 160.8 lux
+CAB-CE-08,ceremony,191.7,191.7,R0-legacy-ratio(原签未动),none,R2,REPLACE,3.7,HX-20261203-06,待换-R2改派单未领,待换：原 R1 单 HX-20261203-06 未领，已改派 R2 规格 183.5 lux
+CAB-CE-09,ceremony,217.6,217.6,R0-legacy-ratio(原签未动),none,R2,REPLACE,2.5,HX-20261203-07,待换-R2改派单未领,待换：原 R1 单 HX-20261203-07 未领，已改派 R2 规格 206.6 lux
+CAB-CE-10,ceremony,244.8,244.8,R0-legacy-ratio(原签保留),none,R2,KEEP,0.45,,留签,无待换：R1/R2 两尺均判定留签
+CAB-CE-11,ceremony,271.9,271.9,R0-legacy-ratio(原签保留),none,R2,KEEP,1.99,HX-20261203-D02,留签-草稿单撤回,无待换：R2 重判留签，未领单 HX-20261203-D02 已撤回
+CAB-CE-12,ceremony,296.8,273.7,R1,receipted@2026-12-02T20:02:50Z,R2,REPLACE,4.76,HX-20261203-08,已换签-回执合格留用,无待换：已按 R1 单实贴并回执，R2 重判合格（差≤2lux）
+CAB-CE-13,ceremony,12.3,12.3,R0-legacy-ratio(原签未动),none,R2,OUT_OLD,3.73,HX-20261203-R2S-01,待换-补测R2单未领,待换：补测后 R2 换签单 HX-20261203-R2S-01 已派未领（规格 7.8 lux）
+CAB-CE-14,ceremony,320.5,320.5,R0-legacy-ratio(原签未动),none,R2,REPLACE,7.28,HX-20261203-09,待换-R2改派单未领,待换：原 R1 单 HX-20261203-09 未领，已改派 R2 规格 293.4 lux
+CAB-TO-01,tools,27.0,27.0,R0-legacy-ratio(原签保留),none,R2,KEEP,1.72,,留签,无待换：R1/R2 两尺均判定留签
+CAB-TO-02,tools,49.1,49.1,R0-legacy-ratio(原签保留),none,R2,KEEP,0.53,,留签,无待换：R1/R2 两尺均判定留签
+CAB-TO-03,tools,73.3,73.3,R0-legacy-ratio(原签未动),none,R2,REPLACE,2.28,HX-20261203-10,待换-R2改派单未领,待换：原 R1 单 HX-20261203-10 未领，已改派 R2 规格 60.7 lux
+CAB-TO-04,tools,94.7,94.7,R0-legacy-ratio(原签未动),none,R2,REPLACE,3.16,HX-20261203-11,待换-R2改派单未领,待换：原 R1 单 HX-20261203-11 未领，已改派 R2 规格 78.7 lux
+CAB-TO-05,tools,118.9,118.9,R0-legacy-ratio(原签未动),none,R2,REPLACE,4.3,HX-20261203-12,待换-R2改派单未领,待换：原 R1 单 HX-20261203-12 未领，已改派 R2 规格 99.1 lux
+CAB-TO-06,tools,143.8,119.2,R1,receipted@2026-12-02T20:02:39Z,R2,REPLACE,4.57,HX-20261203-13,已换签-回执合格留用,无待换：已按 R1 单实贴并回执，R2 重判合格（差≤2lux）
+CAB-TO-07,tools,167.5,167.5,R0-legacy-ratio(原签未动),none,R2,REPLACE,4.57,HX-20261203-14,待换-R2改派单未领,待换：原 R1 单 HX-20261203-14 未领，已改派 R2 规格 138.2 lux
+CAB-TO-08,tools,193.2,158.6,R1,receipted@2026-12-02T20:02:33Z,R2,REPLACE,4.52,HX-20261203-15,已换签-回执合格留用,无待换：已按 R1 单实贴并回执，R2 重判合格（差≤2lux）
+CAB-TO-09,tools,218.7,178.1,R1,receipted@2026-12-02T20:01:47Z,R2,REPLACE,3.71,HX-20261203-16,已换签-回执合格留用,无待换：已按 R1 单实贴并回执，R2 重判合格（差≤2lux）
+CAB-TO-10,tools,243.9,197.4,R1,receipted@2026-12-02T20:02:28Z,R2,REPLACE,2.85,HX-20261203-17,已换签-回执合格留用,无待换：已按 R1 单实贴并回执，R2 重判合格（差≤2lux）
+CAB-TO-11,tools,272.7,272.7,R0-legacy-ratio(原签保留),none,R2,KEEP,1.37,,留签,无待换：R1/R2 两尺均判定留签
+CAB-TO-12,tools,300.3,300.3,R0-legacy-ratio(原签保留),none,R2,KEEP,0.32,,留签,无待换：R1/R2 两尺均判定留签
+CAB-TO-13,tools,11.6,11.6,R0-legacy-ratio(原签未动),none,R2,OUT_OLD,3.35,HX-20261203-R2S-02,待换-补测R2单未领,待换：补测后 R2 换签单 HX-20261203-R2S-02 已派未领（规格 5.9 lux）
+CAB-TO-14,tools,320.9,253.6,R1,receipted@2026-12-02T20:02:54Z,R2,REPLACE,2.33,HX-20261203-18,已换签-回执合格留用,无待换：已按 R1 单实贴并回执，R2 重判合格（差≤2lux）
+CAB-WE-01,weaving,29.4,29.4,R0-legacy-ratio(原签保留),none,R2,KEEP,1.46,HX-20261203-D03,留签-草稿单撤回,无待换：R2 重判留签，未领单 HX-20261203-D03 已撤回
+CAB-WE-02,weaving,50.3,50.3,R0-legacy-ratio(原签保留),none,R2,KEEP,1.17,,留签,无待换：R1/R2 两尺均判定留签
+CAB-WE-03,weaving,73.5,86.8,R1,receipted@2026-12-02T20:01:44Z,R2,REPLACE,3.12,HX-20261203-19,已换签-回执合格留用,无待换：已按 R1 单实贴并回执，R2 重判合格（差≤2lux）
+CAB-WE-04,weaving,95.4,95.4,R0-legacy-ratio(原签未动),none,R2,REPLACE,4.22,HX-20261203-20,待换-R2改派单未领,待换：原 R1 单 HX-20261203-20 未领，已改派 R2 规格 113.0 lux
+CAB-WE-05,weaving,118.8,118.8,R0-legacy-ratio(原签未动),none,R2,REPLACE,4.52,HX-20261203-21,待换-R2改派单未领,待换：原 R1 单 HX-20261203-21 未领，已改派 R2 规格 139.9 lux
+CAB-WE-06,weaving,144.2,169.0,R1,receipted@2026-12-02T20:01:47Z,R2,REPLACE,4.48,HX-20261203-22,已换签-回执合格留用,无待换：已按 R1 单实贴并回执，R2 重判合格（差≤2lux）
+CAB-WE-07,weaving,168.8,168.8,R0-legacy-ratio(原签未动),none,R2,REPLACE,3.0,HX-20261203-23,待换-R2改派单未领,待换：原 R1 单 HX-20261203-23 未领，已改派 R2 规格 195.4 lux
+CAB-WE-08,weaving,192.9,192.9,R0-legacy-ratio(原签保留),none,R2,KEEP,1.07,,留签,无待换：R1/R2 两尺均判定留签
+CAB-WE-09,weaving,218.4,218.4,R0-legacy-ratio(原签保留),none,R2,KEEP,1.76,HX-20261203-D04,留签-草稿单撤回,无待换：R2 重判留签，未领单 HX-20261203-D04 已撤回
+CAB-WE-10,weaving,245.0,245.0,R0-legacy-ratio(原签未动),none,R2,REPLACE,4.36,HX-20261203-24,待换-R2改派单未领,待换：原 R1 单 HX-20261203-24 未领，已改派 R2 规格 274.9 lux
+CAB-WE-11,weaving,272.9,272.9,R0-legacy-ratio(原签未动),none,R2,OUT_OLD,8.81,HX-20261203-R2S-03,待换-补测R2单未领,待换：补测后 R2 换签单 HX-20261203-R2S-03 已派未领（规格 302.3 lux）
+CAB-WE-12,weaving,298.1,298.1,R0-legacy-ratio(原签未动),none,R2,OUT_OLD,13.33,HX-20261203-R2S-04,待换-补测R2单未领,待换：补测后 R2 换签单 HX-20261203-R2S-04 已派未领（规格 326.5 lux）
+CAB-WE-13,weaving,11.4,11.4,R0-legacy-ratio(原签未动),none,R2,OUT_OLD,4.56,HX-20261203-R2S-05,待换-补测R2单未领,待换：补测后 R2 换签单 HX-20261203-R2S-05 已派未领（规格 8.4 lux）
+CAB-WE-14,weaving,321.1,321.1,R0-legacy-ratio(原签未动),none,R2,OUT_OLD,17.46,HX-20261203-R2S-06,待换-补测R2单未领,待换：补测后 R2 换签单 HX-20261203-R2S-06 已派未领（规格 348.5 lux）

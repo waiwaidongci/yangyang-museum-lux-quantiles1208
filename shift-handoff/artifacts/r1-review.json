@@ -1,0 +1,7 @@
+{
+  "verdict": "approve",
+  "note": "R1 秩高斯分位尺 holdout MAE=0.3005 lux <= 10 门槛，三厅均无越界留出点，分位结点与发布字段齐全，批准作为新尺 R1 进入柜签比对。",
+  "run_id": "9c156626-47be-4592-ae38-4d71f1695aa5",
+  "reviewer": "reviewer",
+  "created_at": "2026-12-02T19:59:53.606760Z"
+}

@@ -1,0 +1,7 @@
+{
+  "verdict": "approve",
+  "note": "R2 补测扩展批（180+12 外量程测点，192 行）重拟合秩高斯分位尺，holdout MAE=0.2437 lux <= 10，三厅高低端结点已覆盖补测量程，批准为最新获批尺 R2。",
+  "run_id": "7ed1a0a9-9eb0-4ac1-baac-4bcfeefac40b",
+  "reviewer": "reviewer",
+  "created_at": "2026-12-02T20:01:53.188579Z"
+}
